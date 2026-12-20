@@ -1,0 +1,10 @@
+/.venv
+__pycache__/
+*.pyc
+.pytest_cache/
+exercises.py
+exercises_dirty.py
+tests_template.py
+lab_spec.md
+.ipynb_checkpoints/
+.claude/worktrees

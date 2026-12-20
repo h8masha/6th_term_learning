@@ -1,0 +1,668 @@
+{
+  "students": {
+    "SevaKarlov2005": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/1",
+      "pr_number": 1,
+      "submitted_at": "2026-04-01T20:21:51.994780+00:00",
+      "reviewers_assigned": [
+        "G3RKAS",
+        "NikitaGoldashevsky"
+      ],
+      "reviewer_assigned_at": {
+        "G3RKAS": "2026-04-02T13:01:58.205734+00:00",
+        "NikitaGoldashevsky": "2026-04-08T14:43:47.349821+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "dorofeevalexru",
+        "pixele55"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-04-09T13:07:57.982055+00:00",
+      "received_completed_at": "2026-04-12T18:47:48.998730+00:00"
+    },
+    "G3RKAS": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/2",
+      "pr_number": 2,
+      "submitted_at": "2026-04-02T13:01:58.205715+00:00",
+      "reviewers_assigned": [
+        "NikitaGoldashevsky",
+        "dorofeevalexru"
+      ],
+      "reviewer_assigned_at": {
+        "NikitaGoldashevsky": "2026-04-08T14:43:48.285967+00:00",
+        "dorofeevalexru": "2026-04-08T17:59:41.466058+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "SevaKarlov2005",
+        "pixele55",
+        "folp3x"
+      ],
+      "reviews_given": 3,
+      "completed": true,
+      "given_completed_at": "2026-04-11T17:00:27.920165+00:00",
+      "received_completed_at": "2026-04-12T19:14:38.215622+00:00"
+    },
+    "NikitaGoldashevsky": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/3",
+      "pr_number": 3,
+      "submitted_at": "2026-04-08T14:43:47.349797+00:00",
+      "reviewers_assigned": [
+        "dorofeevalexru",
+        "pixele55"
+      ],
+      "reviewer_assigned_at": {
+        "dorofeevalexru": "2026-04-08T17:59:42.320509+00:00",
+        "pixele55": "2026-04-09T09:21:36.519092+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "SevaKarlov2005",
+        "G3RKAS",
+        "folp3x"
+      ],
+      "reviews_given": 3,
+      "completed": true,
+      "received_completed_at": "2026-04-09T13:19:01.370207+00:00",
+      "given_completed_at": "2026-04-12T19:14:38.215622+00:00"
+    },
+    "dorofeevalexru": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/4",
+      "pr_number": 4,
+      "submitted_at": "2026-04-08T17:59:41.466034+00:00",
+      "reviewers_assigned": [
+        "SevaKarlov2005",
+        "pixele55"
+      ],
+      "reviewer_assigned_at": {
+        "SevaKarlov2005": "2026-04-08T17:59:43.200041+00:00",
+        "pixele55": "2026-04-09T09:21:37.667149+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "G3RKAS",
+        "NikitaGoldashevsky"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-04-08T19:41:32.820824+00:00",
+      "received_completed_at": "2026-04-09T15:43:34.739372+00:00"
+    },
+    "pixele55": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/5",
+      "pr_number": 5,
+      "submitted_at": "2026-04-09T09:21:36.519050+00:00",
+      "reviewers_assigned": [
+        "SevaKarlov2005",
+        "G3RKAS"
+      ],
+      "reviewer_assigned_at": {
+        "SevaKarlov2005": "2026-04-09T09:21:38.586176+00:00",
+        "G3RKAS": "2026-04-09T09:21:39.336345+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "NikitaGoldashevsky",
+        "dorofeevalexru",
+        "strongpersonality"
+      ],
+      "reviews_given": 3,
+      "completed": true,
+      "given_completed_at": "2026-04-09T15:43:34.739372+00:00",
+      "received_completed_at": "2026-04-11T17:00:27.920165+00:00"
+    },
+    "folp3x": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/6",
+      "pr_number": 6,
+      "submitted_at": "2026-04-09T13:51:56.739468+00:00",
+      "reviewers_assigned": [
+        "NikitaGoldashevsky",
+        "G3RKAS"
+      ],
+      "reviewer_assigned_at": {
+        "NikitaGoldashevsky": "2026-04-09T13:51:56.739495+00:00",
+        "G3RKAS": "2026-04-09T13:51:57.959392+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "strongpersonality",
+        "MikeMalenkov2005"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-04-10T10:28:16.657158+00:00",
+      "received_completed_at": "2026-04-12T19:29:15.281537+00:00"
+    },
+    "strongpersonality": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/7",
+      "pr_number": 7,
+      "submitted_at": "2026-04-09T15:23:54.685983+00:00",
+      "reviewers_assigned": [
+        "folp3x",
+        "pixele55"
+      ],
+      "reviewer_assigned_at": {
+        "folp3x": "2026-04-09T15:23:54.686012+00:00",
+        "pixele55": "2026-04-09T15:23:55.439214+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "MikeMalenkov2005",
+        "Dmitry0345"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "received_completed_at": "2026-04-09T17:02:35.490272+00:00",
+      "given_completed_at": "2026-04-13T21:21:28.605244+00:00"
+    },
+    "MikeMalenkov2005": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/8",
+      "pr_number": 8,
+      "submitted_at": "2026-04-10T08:34:02.893828+00:00",
+      "reviewers_assigned": [
+        "strongpersonality",
+        "folp3x"
+      ],
+      "reviewer_assigned_at": {
+        "strongpersonality": "2026-04-10T08:34:02.893853+00:00",
+        "folp3x": "2026-04-10T08:34:04.080506+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "Dmitry0345",
+        "Rophey"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-04-12T20:01:41.346487+00:00",
+      "received_completed_at": "2026-04-13T21:21:28.605244+00:00"
+    },
+    "Dmitry0345": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/9",
+      "pr_number": 9,
+      "submitted_at": "2026-04-10T09:51:08.675467+00:00",
+      "reviewers_assigned": [
+        "MikeMalenkov2005",
+        "strongpersonality"
+      ],
+      "reviewer_assigned_at": {
+        "MikeMalenkov2005": "2026-04-10T09:51:08.675495+00:00",
+        "strongpersonality": "2026-04-10T09:51:09.576307+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "Rophey",
+        "Artorias-Abyss"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "received_completed_at": "2026-04-13T20:30:41.542338+00:00",
+      "given_completed_at": "2026-04-16T19:55:31.828822+00:00"
+    },
+    "Rophey": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/10",
+      "pr_number": 10,
+      "submitted_at": "2026-04-12T16:50:23.160180+00:00",
+      "reviewers_assigned": [
+        "Dmitry0345",
+        "MikeMalenkov2005"
+      ],
+      "reviewer_assigned_at": {
+        "Dmitry0345": "2026-04-12T16:50:23.160208+00:00",
+        "MikeMalenkov2005": "2026-04-12T16:50:23.961225+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "Artorias-Abyss",
+        "drachkyan"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "received_completed_at": "2026-04-16T19:55:31.828822+00:00",
+      "given_completed_at": "2026-04-17T12:36:02.564181+00:00"
+    },
+    "Artorias-Abyss": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/13",
+      "pr_number": 13,
+      "submitted_at": "2026-04-12T21:14:06.637466+00:00",
+      "reviewers_assigned": [
+        "Rophey",
+        "Dmitry0345"
+      ],
+      "reviewer_assigned_at": {
+        "Rophey": "2026-04-12T21:14:06.637492+00:00",
+        "Dmitry0345": "2026-04-12T21:14:07.585249+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "drachkyan",
+        "Killazius"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "received_completed_at": "2026-04-16T16:31:50.999910+00:00",
+      "given_completed_at": "2026-05-05T14:30:34.699959+00:00"
+    },
+    "drachkyan": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/14",
+      "pr_number": 14,
+      "submitted_at": "2026-04-17T08:30:32.760484+00:00",
+      "reviewers_assigned": [
+        "Artorias-Abyss",
+        "Rophey"
+      ],
+      "reviewer_assigned_at": {
+        "Artorias-Abyss": "2026-04-17T08:30:32.760522+00:00",
+        "Rophey": "2026-04-17T08:30:33.783863+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "Killazius",
+        "akendardi"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-04-25T14:22:12.186711+00:00",
+      "received_completed_at": "2026-05-05T14:30:34.699959+00:00"
+    },
+    "Killazius": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/15",
+      "pr_number": 15,
+      "submitted_at": "2026-04-18T17:46:22.830307+00:00",
+      "reviewers_assigned": [
+        "drachkyan",
+        "Artorias-Abyss"
+      ],
+      "reviewer_assigned_at": {
+        "drachkyan": "2026-04-18T17:46:22.830345+00:00",
+        "Artorias-Abyss": "2026-04-18T17:46:23.546665+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "akendardi",
+        "dont-pan1c"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-04-25T08:55:48.603572+00:00",
+      "received_completed_at": "2026-04-27T20:27:35.498604+00:00"
+    },
+    "akendardi": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/16",
+      "pr_number": 16,
+      "submitted_at": "2026-04-19T18:23:59.058483+00:00",
+      "reviewers_assigned": [
+        "Killazius",
+        "drachkyan"
+      ],
+      "reviewer_assigned_at": {
+        "Killazius": "2026-04-19T18:23:59.058515+00:00",
+        "drachkyan": "2026-04-19T18:23:59.752270+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "dont-pan1c",
+        "TomTork"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-04-24T04:38:38.606027+00:00",
+      "received_completed_at": "2026-04-25T14:22:12.186711+00:00"
+    },
+    "dont-pan1c": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/17",
+      "pr_number": 17,
+      "submitted_at": "2026-04-22T20:29:04.807684+00:00",
+      "reviewers_assigned": [
+        "akendardi",
+        "Killazius"
+      ],
+      "reviewer_assigned_at": {
+        "akendardi": "2026-04-22T20:29:04.807718+00:00",
+        "Killazius": "2026-04-22T20:29:05.935290+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "TomTork",
+        "Dbskiy"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "received_completed_at": "2026-04-25T08:55:48.603572+00:00",
+      "given_completed_at": "2026-05-07T22:34:46.500916+00:00"
+    },
+    "TomTork": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/18",
+      "pr_number": 18,
+      "submitted_at": "2026-04-23T17:22:08.365622+00:00",
+      "reviewers_assigned": [
+        "dont-pan1c",
+        "akendardi"
+      ],
+      "reviewer_assigned_at": {
+        "dont-pan1c": "2026-04-23T17:22:08.365651+00:00",
+        "akendardi": "2026-04-23T17:22:09.243825+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "Dbskiy",
+        "h8masha"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "received_completed_at": "2026-04-24T04:38:38.606027+00:00",
+      "given_completed_at": "2026-05-03T22:03:35.448463+00:00"
+    },
+    "Dbskiy": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/19",
+      "pr_number": 19,
+      "submitted_at": "2026-04-28T18:35:18.865236+00:00",
+      "reviewers_assigned": [
+        "TomTork",
+        "dont-pan1c"
+      ],
+      "reviewer_assigned_at": {
+        "TomTork": "2026-04-28T18:35:18.865269+00:00",
+        "dont-pan1c": "2026-04-28T18:35:19.674850+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "h8masha",
+        "asqx"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "received_completed_at": "2026-05-07T22:34:46.500916+00:00",
+      "given_completed_at": "2026-05-19T19:38:23.466166+00:00"
+    },
+    "h8masha": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/20",
+      "pr_number": 20,
+      "submitted_at": "2026-04-29T18:07:11.928637+00:00",
+      "reviewers_assigned": [
+        "Dbskiy",
+        "TomTork"
+      ],
+      "reviewer_assigned_at": {
+        "Dbskiy": "2026-04-29T18:07:11.928682+00:00",
+        "TomTork": "2026-04-29T18:07:12.971578+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "asqx",
+        "zaykaa0"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "received_completed_at": "2026-05-03T22:03:35.448463+00:00",
+      "given_completed_at": "2026-05-28T12:17:54.926745+00:00"
+    },
+    "asqx": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/21",
+      "pr_number": 21,
+      "submitted_at": "2026-05-04T12:13:25.893127+00:00",
+      "reviewers_assigned": [
+        "h8masha",
+        "Dbskiy"
+      ],
+      "reviewer_assigned_at": {
+        "h8masha": "2026-05-04T12:13:25.893163+00:00",
+        "Dbskiy": "2026-05-04T12:13:26.756452+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "zaykaa0",
+        "siailya"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-05-20T07:34:45.732399+00:00",
+      "received_completed_at": "2026-05-22T10:24:16.181839+00:00"
+    },
+    "zaykaa0": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/22",
+      "pr_number": 22,
+      "submitted_at": "2026-05-13T19:29:16.842101+00:00",
+      "reviewers_assigned": [
+        "asqx",
+        "h8masha"
+      ],
+      "reviewer_assigned_at": {
+        "asqx": "2026-05-13T19:29:16.842137+00:00",
+        "h8masha": "2026-05-13T19:29:17.642194+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "siailya",
+        "Abc4hero"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-05-27T13:18:32.477262+00:00",
+      "received_completed_at": "2026-05-28T12:17:54.926745+00:00"
+    },
+    "siailya": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/23",
+      "pr_number": 23,
+      "submitted_at": "2026-05-16T19:54:38.095413+00:00",
+      "reviewers_assigned": [
+        "zaykaa0",
+        "asqx"
+      ],
+      "reviewer_assigned_at": {
+        "zaykaa0": "2026-05-16T19:54:38.095450+00:00",
+        "asqx": "2026-05-16T19:54:38.919513+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "Abc4hero",
+        "Daniel1212649"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-05-25T20:13:46.321995+00:00",
+      "received_completed_at": "2026-05-27T13:18:32.477262+00:00"
+    },
+    "Abc4hero": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/24",
+      "pr_number": 24,
+      "submitted_at": "2026-05-16T21:02:14.056652+00:00",
+      "reviewers_assigned": [
+        "siailya",
+        "zaykaa0"
+      ],
+      "reviewer_assigned_at": {
+        "siailya": "2026-05-16T21:02:14.056692+00:00",
+        "zaykaa0": "2026-05-16T21:02:14.739749+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "Daniel1212649",
+        "tanj188"
+      ],
+      "reviews_given": 1,
+      "completed": true,
+      "received_completed_at": "2026-05-27T13:17:38.632707+00:00"
+    },
+    "Daniel1212649": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/25",
+      "pr_number": 25,
+      "submitted_at": "2026-05-17T13:23:33.448950+00:00",
+      "reviewers_assigned": [
+        "Abc4hero",
+        "siailya"
+      ],
+      "reviewer_assigned_at": {
+        "Abc4hero": "2026-05-17T13:23:33.448985+00:00",
+        "siailya": "2026-05-17T13:23:34.094213+00:00"
+      },
+      "reviews_received": 2,
+      "reviewing": [
+        "tanj188",
+        "DKADeveloper"
+      ],
+      "reviews_given": 2,
+      "completed": true,
+      "given_completed_at": "2026-05-25T08:21:45.378886+00:00",
+      "received_completed_at": "2026-05-25T20:13:46.321995+00:00"
+    },
+    "tanj188": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/26",
+      "pr_number": 26,
+      "submitted_at": "2026-05-22T13:46:33.461552+00:00",
+      "reviewers_assigned": [
+        "Daniel1212649",
+        "Abc4hero"
+      ],
+      "reviewer_assigned_at": {
+        "Daniel1212649": "2026-05-22T13:46:33.461588+00:00",
+        "Abc4hero": "2026-05-22T13:46:34.475926+00:00"
+      },
+      "reviews_received": 1,
+      "reviewing": [
+        "DKADeveloper",
+        "imnoname"
+      ],
+      "reviews_given": 0,
+      "completed": false
+    },
+    "DKADeveloper": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/27",
+      "pr_number": 27,
+      "submitted_at": "2026-05-25T08:14:17.315187+00:00",
+      "reviewers_assigned": [
+        "tanj188",
+        "Daniel1212649"
+      ],
+      "reviewer_assigned_at": {
+        "tanj188": "2026-05-25T08:14:17.315266+00:00",
+        "Daniel1212649": "2026-05-25T08:14:18.309106+00:00"
+      },
+      "reviews_received": 1,
+      "reviewing": [
+        "imnoname",
+        "sendmeyoursm1le"
+      ],
+      "reviews_given": 1,
+      "completed": false
+    },
+    "imnoname": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/31",
+      "pr_number": 31,
+      "submitted_at": "2026-05-28T13:20:08.096912+00:00",
+      "reviewers_assigned": [
+        "DKADeveloper",
+        "tanj188"
+      ],
+      "reviewer_assigned_at": {
+        "DKADeveloper": "2026-05-28T13:20:08.096952+00:00",
+        "tanj188": "2026-05-28T13:20:09.312433+00:00"
+      },
+      "reviews_received": 1,
+      "reviewing": [
+        "sendmeyoursm1le"
+      ],
+      "reviews_given": 0,
+      "completed": false
+    },
+    "sendmeyoursm1le": {
+      "pr_url": "https://github.com/suai-mlb-2026/peer-review-hub/pull/35",
+      "pr_number": 35,
+      "submitted_at": "2026-05-28T22:35:36.281778+00:00",
+      "reviewers_assigned": [
+        "imnoname",
+        "DKADeveloper"
+      ],
+      "reviewer_assigned_at": {
+        "imnoname": "2026-05-28T22:35:36.281817+00:00",
+        "DKADeveloper": "2026-05-28T22:35:37.015750+00:00"
+      },
+      "reviews_received": 0,
+      "reviewing": [],
+      "reviews_given": 0,
+      "completed": false
+    }
+  },
+  "pending": [],
+  "last_reminded_at": {
+    "G3RKAS->SevaKarlov2005": "2026-04-06T08:38:47.417935+00:00",
+    "NikitaGoldashevsky->SevaKarlov2005": "2026-04-12T08:22:27.356328+00:00",
+    "NikitaGoldashevsky->G3RKAS": "2026-04-12T08:22:27.356328+00:00",
+    "strongpersonality->MikeMalenkov2005": "2026-04-13T08:49:27.873118+00:00",
+    "Dmitry0345->Rophey": "2026-04-16T08:41:02.673545+00:00",
+    "Rophey->Artorias-Abyss": "2026-04-16T08:41:02.673545+00:00",
+    "Dmitry0345->Artorias-Abyss": "2026-04-16T08:41:02.673545+00:00",
+    "Artorias-Abyss->drachkyan": "2026-05-04T08:57:01.712342+00:00",
+    "drachkyan->Killazius": "2026-04-22T08:42:28.708155+00:00",
+    "Artorias-Abyss->Killazius": "2026-04-26T08:32:14.231238+00:00",
+    "Killazius->akendardi": "2026-04-23T08:43:21.846819+00:00",
+    "drachkyan->akendardi": "2026-04-23T08:43:21.846819+00:00",
+    "dont-pan1c->Dbskiy": "2026-05-05T08:52:04.648082+00:00",
+    "Dbskiy->h8masha": "2026-05-03T08:40:08.335712+00:00",
+    "TomTork->h8masha": "2026-05-03T08:40:08.335712+00:00",
+    "h8masha->asqx": "2026-05-22T09:14:03.867535+00:00",
+    "Dbskiy->asqx": "2026-05-18T09:20:52.365130+00:00",
+    "asqx->zaykaa0": "2026-05-17T08:48:30.400722+00:00",
+    "h8masha->zaykaa0": "2026-05-27T09:17:02.808641+00:00",
+    "zaykaa0->siailya": "2026-05-27T09:17:02.808641+00:00",
+    "siailya->Abc4hero": "2026-05-24T08:57:46.703087+00:00",
+    "zaykaa0->Abc4hero": "2026-05-27T09:17:02.808641+00:00",
+    "Abc4hero->Daniel1212649": "2026-05-21T09:16:07.030174+00:00",
+    "siailya->Daniel1212649": "2026-05-25T09:28:54.054401+00:00",
+    "Abc4hero->tanj188": "2026-05-26T09:19:36.586340+00:00",
+    "tanj188->DKADeveloper": "2026-05-28T09:24:09.504042+00:00"
+  },
+  "counted_reviews": [
+    "G3RKAS->SevaKarlov2005",
+    "dorofeevalexru->G3RKAS",
+    "dorofeevalexru->NikitaGoldashevsky",
+    "SevaKarlov2005->dorofeevalexru",
+    "SevaKarlov2005->pixele55",
+    "pixele55->NikitaGoldashevsky",
+    "pixele55->dorofeevalexru",
+    "folp3x->strongpersonality",
+    "pixele55->strongpersonality",
+    "folp3x->MikeMalenkov2005",
+    "MikeMalenkov2005->Dmitry0345",
+    "G3RKAS->pixele55",
+    "G3RKAS->folp3x",
+    "NikitaGoldashevsky->SevaKarlov2005",
+    "NikitaGoldashevsky->G3RKAS",
+    "NikitaGoldashevsky->folp3x",
+    "MikeMalenkov2005->Rophey",
+    "strongpersonality->Dmitry0345",
+    "strongpersonality->MikeMalenkov2005",
+    "Dmitry0345->Artorias-Abyss",
+    "Rophey->Artorias-Abyss",
+    "Dmitry0345->Rophey",
+    "Rophey->drachkyan",
+    "drachkyan->Killazius",
+    "akendardi->dont-pan1c",
+    "dont-pan1c->TomTork",
+    "akendardi->TomTork",
+    "Killazius->akendardi",
+    "Killazius->dont-pan1c",
+    "drachkyan->akendardi",
+    "Artorias-Abyss->Killazius",
+    "TomTork->Dbskiy",
+    "Dbskiy->h8masha",
+    "TomTork->h8masha",
+    "Artorias-Abyss->drachkyan",
+    "dont-pan1c->Dbskiy",
+    "asqx->zaykaa0",
+    "Dbskiy->asqx",
+    "asqx->siailya",
+    "Abc4hero->Daniel1212649",
+    "h8masha->asqx",
+    "Daniel1212649->tanj188",
+    "Daniel1212649->DKADeveloper",
+    "siailya->Abc4hero",
+    "siailya->Daniel1212649",
+    "zaykaa0->Abc4hero",
+    "zaykaa0->siailya",
+    "h8masha->zaykaa0",
+    "DKADeveloper->imnoname"
+  ]
+}
