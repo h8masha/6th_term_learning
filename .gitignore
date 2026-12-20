@@ -1,0 +1,33 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+~$*
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Android and build output
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+*.class
+*.log
+
+# Office temporary files
+*.tmp
+*.bak
